@@ -52,7 +52,7 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "zen-browser";
-  version = "1.26b";
+  version = "1.27b";
 
   src = let
     repo = "https://github.com/zen-browser/desktop";
@@ -72,7 +72,7 @@ stdenv.mkDerivation (finalAttrs: {
     fetchzip {
       inherit url;
       inherit (archive) extension;
-      hash = "sha256-pmbYEVguns2Qjh1h+OewvntZypOIWG3i3DI8pjjKdSw=";
+      hash = "sha256-JiDV4gyh1haDuawZYawrCzF3QAg86XNqYInKHr3KIlo=";
     };
 
   runtimeLibs = [
